@@ -1,0 +1,22 @@
+Qearl video-engine tools image: third-party software and where its source is
+
+This image holds only open-source tools, unmodified, as published by their projects. It holds no Qearl code and no
+video-recipe code. Each component keeps its own licence:
+
+- Ubuntu 24.04 base and apt packages (ffmpeg, python3, the Chrome shared libraries, the Vulkan and EGL loaders,
+  fonts-dejavu-core): each package's licence is in /usr/share/doc/<package>/copyright. Source: http://archive.ubuntu.com/ubuntu
+  (apt-get source <package>, noble).
+- Node.js 22.14.0: MIT plus bundled licences in /opt/vr-tools/node/LICENSE. Source: https://nodejs.org/dist/v22.14.0/
+- three 0.160.0: MIT. puppeteer-core 23.11.1: Apache-2.0. Both in /opt/vr-tools/node_modules with their licence files.
+- chrome-headless-shell 131.0.6778.204 (Chrome for Testing): Chromium's BSD-3-Clause licence and its third-party licences.
+  Source: https://chromium.googlesource.com/chromium/src/+/refs/tags/131.0.6778.204
+- Python venv /opt/vr-tools/py: kokoro-onnx 0.6.1 (MIT), onnx 1.24.0 (Apache-2.0), onnxruntime 1.22.1 (MIT), numpy 2.3.1 and
+  scipy 1.16.2 (BSD-3-Clause), soundfile 0.14.0 (BSD-3-Clause), pyloudnorm 0.2.0 (MIT), and what pip installed with them
+  (licences in each package's dist-info). Source: https://pypi.org (the same versions' source distributions).
+- phonemizer and espeakng-loader with libespeak-ng (installed by kokoro-onnx): GPL-3.0-or-later. They are unmodified.
+  Source: https://pypi.org/project/phonemizer-fork/ , https://pypi.org/project/espeakng-loader/ , https://github.com/espeak-ng/espeak-ng
+  They run only inside the engine's separate voice program, never linked into other code.
+- Kokoro-82M v1.0 model and voices (/opt/vr-tools/models): Apache-2.0. Source: https://huggingface.co/hexgrad/Kokoro-82M and
+  https://github.com/thewh1teagle/kokoro-onnx/releases/tag/model-files-v1.0 . The model file has one added graph output
+  (the duration predictor's frames per phoneme); nothing else changed.
+- runpod 2.5.0 (MIT) and its dependencies, in /opt/rp. Source: https://pypi.org/project/runpod/2.5.0/
