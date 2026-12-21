@@ -1,0 +1,17 @@
+Copyright (c) 2026 Qearl Systems. All rights reserved.
+
+This repository and the container image published from it (together, the "Work") are
+proprietary. No permission is granted to use, copy, modify, merge, publish, distribute,
+sublicense, sell, or create derivative works of the Work, in whole or in part, by any
+means, without the prior written permission of Qearl Systems.
+
+The Work being publicly visible or downloadable, including viewing it on GitHub or pulling
+the image from a public registry, does not grant any licence or right of any kind. GitHub's
+Terms of Service grant only the limited rights stated there and nothing more.
+
+Third-party components included in the container image are not covered by this notice.
+Each remains under its own licence, as listed in NOTICE.txt in this repository and at
+/opt/licenses/NOTICE.txt inside the image. Nothing in this notice limits any right you
+have under those third-party licences.
+
+THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
